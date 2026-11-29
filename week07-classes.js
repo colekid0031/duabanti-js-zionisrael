@@ -13,6 +13,7 @@ class Book {
   }
 
   summary() {
+    
     return `${this.title} was created by ${this.author} in ${this.year}`;
   }
 
