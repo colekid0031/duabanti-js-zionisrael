@@ -19,7 +19,6 @@
 //   - Some students have no name on record. shout() must cope with that. Do not
 //     edit the data — real data is like this.
 //   - Keep the function names as they are; the checker calls them by name.
-
 const PASS_MARK = 50;
 
 // The bonus someone typed in. Run `node week08-broken.js 7` to try another one.
@@ -34,7 +33,8 @@ const students = [
 ];
 
 function average(scores) {
-  if (scores.length === 0) {return 0;}
+  if (scores.length === 0) {
+return 0;}
 
   let total = 0;
   for (let i = 0; i < scores.length; i++) {
@@ -42,7 +42,6 @@ function average(scores) {
   }
   return total / scores.length;
 }
-console.log(average(students.scores))
 
 function getGrade(score) {
   if (score >= 80) {
@@ -57,18 +56,18 @@ function getGrade(score) {
 }
 
 function hasPassed(score) {
-  if (score = PASS_MARK) {
+  if (score === PASS_MARK) {
     return true;
   }
   return score > PASS_MARK;
 }
 
 function addBonus(score, bonus) {
-  return score + bonus;
+  return score + Number(bonus);
 }
 
 function shout(name) {
-  return name.toUpperCase();
+  return (name ?? "NoName").toUpperCase();
 }
 
 function report(list) {
@@ -77,7 +76,7 @@ function report(list) {
     const avg = average(student.scores);
     lines.push(`${shout(student.name)}: ${avg} (${getGrade(avg)})`);
   }
-  const count = lines.length;
+  let count = lines.length;
   count = count + " students";
   return lines.join("\n") + "\n" + count;
 }
