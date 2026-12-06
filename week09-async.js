@@ -11,7 +11,7 @@ async function fetchData(links){
     const users = await usernames.json();
     return users;
 }catch(error){
-    console.error(`${error} internet Drop 404 Fetch Failed`)
+    console.error(`${error}!!! Data Drop 404 Fetch Failed`)
 } finally{
     console.log(`Fetching data stopped... Rest state`)
 }
