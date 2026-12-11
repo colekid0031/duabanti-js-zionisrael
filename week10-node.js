@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import { createSummary } from './week10-summary.js';
+import chalk from 'chalk';
 
 async function mainFunction() {
   try {
@@ -10,9 +11,9 @@ async function mainFunction() {
 
     await fs.writeFile('./summary.md', summary, 'utf8');
 
-    console.log('Saved summary to file successfully!');
+    console.log(chalk.green('Saved summary to file successfully!'));
   } catch (error) {
-    console.error('Error processing file: Make sure the file exist', error);
+    console.error(chalk.redBright('Error processing file: Make sure the file exist', error));
   }
 }
 
