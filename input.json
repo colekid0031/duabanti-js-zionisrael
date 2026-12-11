@@ -1,0 +1,76 @@
+[
+    
+{  "name": "Mikey",
+  "age": 28,
+  "height_cm": 200,
+  "location": {
+    "city": "Cambridge",
+    "region": "Cambridgeshire",
+    "country": "United Kingdom"
+  },
+  "eye_color": "Black",
+  "device_used": {
+    "type": "Smartphone",
+    "brand": "Samsung",
+    "model": "Galaxy A55",
+    "os": "Android"
+  },
+  "occupation": "Engineer",
+  "interests": [
+    "Welding",
+    "Football",
+    "Carpentry"
+  ],
+  "is_active": true,
+    "is_Male": true},
+
+  {  "name": "Candice",
+  "age": 35,
+  "height_cm": 140,
+  "location": {
+    "city": "Sydney",
+    "region": "New South Wales",
+    "country": "Australia"
+  },
+  "eye_color": "blue",
+  "device_used": {
+    "type": "Computer",
+    "brand": "Apple",
+    "model": "m6 Max",
+    "os": "Mac Os"
+  },
+  "occupation": "Software Developer",
+  "interests": [
+    "Coding",
+    "Gardening",
+    "Reading"
+  ],
+  "is_active": true,
+    "is_Male": false},
+
+  {  "name": "Sean",
+  "age": 10,
+  "height_cm": 100,
+  "location": {
+    "city": "Accra",
+    "region": "Greater Accra", 
+    "country": "Ghana"
+  },
+  "eye_color": "Dark Brown",
+  "device_used": {
+    "type": "PC",
+    "brand": "AlienWare",
+    "model": "PreBuilt I5",
+    "os": "Linux"
+  },
+  "occupation": "Gaming",
+  "interests": [
+    "AV",
+    "Bikes",
+    "Sports"
+  ],
+  "is_active": true,
+    "is_Male": true
+}
+  
+]
